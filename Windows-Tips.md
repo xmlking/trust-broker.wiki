@@ -7,8 +7,9 @@ to start the server with node v0.12.7
   babel-node --stage 0 --harmony server.js
   ```
 
-# IntelliJ windows terminal issue: run this command first. 
+#### IntelliJ windows terminal issue: run this command first. 
 cmd.exe /K "mode con:cols=500 lines=9999&cmd.exe"
 
-# openssl
+#### openssl
+
 set OPENSSL_CONF=<PATH_TO_OpenSSL_ON_WINDOWS>\OpenSSL\share\openssl.cnf

@@ -1,3 +1,5 @@
+#### NPM issue with bcrypt
+
 `bcrypt` depended on `node-gyp`. please check windows prerequisite for [node-gyp](https://github.com/nodejs/node-gyp)
 
 to start the server with node v0.12.7
